@@ -1,0 +1,22 @@
+Codex 接 DeepSeek 一键配置包（Windows + Mac）
+
+【最简单用法】
+Windows：双击「一键配置-Windows.bat」
+Mac：双击「一键配置-Mac.command」（若提示无法打开，右键→打开）
+跟着窗口提示走：装Codex → 拿Key → 粘贴Key → 自动写配置+测试。
+
+【有 Agent 的用法】
+把 SKILL.md 给你的 Agent（Muse/Codex/Claude等），
+或复制「给任何Agent的说明.txt」里的整段发给豆包等任意 Agent。
+
+【你必须自己做的】
+注册 DeepSeek（收验证码）、充值、粘贴自己的 Key。
+Key 只存在你自己电脑的 ~/.codex/config.toml，不上传任何服务器。
+
+【费用】
+Codex 和 CC Switch 免费，只花 DeepSeek 按量费用，先充10元够试很久。
+
+【安全】
+只从官网下载：openai.com/codex、platform.deepseek.com、
+CC Switch 只认 ccswitch.io 和 github.com/farion1231/cc-switch。
+别用破解版、别买第三方中转 Key、别把 Key 发给任何人。

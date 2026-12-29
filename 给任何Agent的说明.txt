@@ -1,0 +1,12 @@
+把下面整段复制发给你的 Agent（豆包、Muse、Codex、Claude、Kimi 等都行）：
+
+---
+请按这个流程带我把 Codex 接上 DeepSeek，一步一步来，每步等我确认再下一步：
+1. 指导我从官网 openai.com/codex 装 Codex（Mac 先确认芯片选对版本）。
+2. 指导我去 DeepSeek 开放平台 platform.deepseek.com 注册、充值10元、在 API Keys 创建 Key 并复制。提醒我开放平台和聊天App钱不通用。
+3. 如果你能操作我的电脑文件：备份后把配置写进 ~/.codex/config.toml，内容为 model="deepseek-flash"、model_provider="deepseek"、forced_login_method="api"，[model_providers.deepseek] 段里 base_url="https://api.deepseek.com/"、wire_api="responses"、experimental_bearer_token 填我的 Key。Key 只存本机，不要上传。
+   如果你不能操作文件：把完整配置发给我，告诉我文件路径和粘贴位置，我自己粘。
+4. 让我完全退出 Codex 再重开，新建任务选空文件夹发测试句验证。
+5. 报错按这个查：401=Key不全或多空格；余额不足=没充或充错账号；404=接口地址或wire_api写错；桌面版看不到模型=先免费账号登录一次并在CC Switch开保留官方登录。
+不要替我注册、收验证码、付款、登录账号，这些我自己来。
+---
